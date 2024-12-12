@@ -14,11 +14,11 @@ _**Just to clarify I will make my documentation of setting up all the virtual ma
 
 **Ubuntu:** https://medium.com/@florenceify74/how-to-download-install-and-run-ubuntu-in-vmware-workstation-ce5f2d4d0438
 
-**CentOS:** https://thesecmaster.com/blog/step-by-step-procedure-to-install-centos-linux-on-vmware-workstation
+**Windows:** https://learn.microsoft.com/en-us/windows/deployment/windows-deployment-scenarios
 
 Top three open source software for data logging and tracking (through Google search): Graylog, Syslog-ng, Elastic stack
 
-At this moment I am not sure how I will analyze the data, but if I have two different virtual machines I am testing on, I could see (data-wise) which software for data log picks up faster or if there is a change directly in the virtual machine. I assume all data will end up being in an excel sheet or a Google sheet labeled properly. 
+At this moment, I am not sure how I will analyze the data, but if I have two different virtual machines I am testing on, I could see (data-wise) which software for data log picks up faster or if there is a change directly in the virtual machine. I assume all data will end up in an Excel sheet or a Google sheet labeled properly. I will log the attack using two sources on the Windows box. Kali is the attacker, Ubuntu is the web application, we will see the traffic of the attack and what was communicated from it, and Windows is where the database is and will log the data found from the attack using two sources MYSQL application log and and Windows event viewer log.
 
 
 
