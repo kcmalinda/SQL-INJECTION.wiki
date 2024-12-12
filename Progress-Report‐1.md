@@ -7,3 +7,4 @@ This week I will set my Kali Linux box.
 **Documentation of Kali Linux configuration:**
 
 * [[1 - Kali Linux Configuration]]
+* [[1 - Kali Linux Configuration]]
