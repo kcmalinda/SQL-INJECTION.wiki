@@ -2,6 +2,8 @@ This week I will set my Kali Linux box.
 
 - Kali Linux is going to be the attacker: MySQL map, automated tools, and database scanner
 
-Documention of Kali Linux configuration:
+
+
+**Documentation of Kali Linux configuration:**
 
 * [[1 - Kali Linux Configuration]]
