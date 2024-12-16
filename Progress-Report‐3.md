@@ -13,4 +13,4 @@ Purpose: merging the two logs, fusing two forces
 * [[1 - Kali Linux Configuration]]
 * [[2 - Ubuntu Debian configuration]]
 * [[3 - Windows configuration]]
-* [[4 - Not specified yet]]
+* [[4 - Data log applications and merges]]
