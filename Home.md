@@ -1,4 +1,17 @@
-Welcome to the SQL-INJECTION wiki!
+# Welcome to the SQL-INJECTION wiki!
+## Capstone Topic Ideas
+* [[Topic 1 ]]
 
-![image](https://github.com/user-attachments/assets/e0ca408d-befa-4687-9425-8f1e0336fcc4)
+* [[Topic 2 ]]
 
+## Literature Review
+* [[Literature Review]]
+
+## Methodology
+* [[Methodology123123]]
+
+## Progress Reports
+
+* [[Progress Report 199]]
+* [[Progress Report 299 ]]
+* [[Progress Report 399 ]]
