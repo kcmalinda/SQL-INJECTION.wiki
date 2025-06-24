@@ -4,7 +4,7 @@
 * [[Literature Review]]
 
 ## Methodology
-* [[Methodology123123]]
+* [[Methodology]]
 
 ## Progress Reports
 
