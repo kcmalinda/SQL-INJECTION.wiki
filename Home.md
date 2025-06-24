@@ -1,8 +1,4 @@
 # Welcome to the SQL-INJECTION wiki!
-## Capstone Topic Ideas
-* [[Topic 1 ]]
-
-* [[Topic 2 ]]
 
 ## Literature Review
 * [[Literature Review]]
