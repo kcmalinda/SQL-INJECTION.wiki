@@ -3,3 +3,6 @@
 - WHAT IS THE SOLUTION?
 
 - WHAT IS KNOWN AND WHAT IS TO BE DISCOVERED?
+
+https://docs.google.com/document/d/1G1KryffoBtU6QS9OgrWO3Jk7q1Ve5XHQGO9PfWmS4U0/edit?tab=t.0
+
