@@ -22,4 +22,4 @@ Our capstone project is...
 * [[Progress Report-2]]
 * [[Progress Report-3]]
 
-### What have we learned?
+# What have we learned?
