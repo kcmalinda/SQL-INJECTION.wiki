@@ -7,6 +7,7 @@ Our capstone project is...
 
 # What are we doing?
 
+# What have we done so far?
 
 ## Deliverables
 ### Literature Review
@@ -20,3 +21,4 @@ Our capstone project is...
 * [[Progress Report-1]]
 * [[Progress Report-2]]
 * [[Progress Report-3]]
+
