@@ -1,6 +1,7 @@
 # Welcome to the SQL-INJECTION wiki!
 
 # What are we doing?
+This project aims to be...
 
 ## Deliverables
 ### Literature Review
