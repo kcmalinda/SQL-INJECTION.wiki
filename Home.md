@@ -1,7 +1,9 @@
 # Welcome to the SQL-INJECTION wiki!
 
 # What are we doing?
-This project aims to be...
+This project aims to showcase our findings, progress, and conclusions as we dive into SQL Injection. As our capstone project, this is our cumulative assessment as students to show off what we have learned, and what we can do in a freeform environment like this.
+
+Our capstone project is...
 
 ## Deliverables
 ### Literature Review
