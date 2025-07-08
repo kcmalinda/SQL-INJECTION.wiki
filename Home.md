@@ -1,12 +1,13 @@
 # Welcome to the SQL-INJECTION wiki!
 
-## Literature Review
+## Deliverables
+### Literature Review
 * [[Literature Review]]
 
-## Methodology
+### Methodology
 * [[Methodology]]
 
-## Progress Reports
+### Progress Reports
 
 * [[Progress Report-1]]
 * [[Progress Report-2]]
