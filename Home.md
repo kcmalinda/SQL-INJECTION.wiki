@@ -1,5 +1,7 @@
 # Welcome to the SQL-INJECTION wiki!
 
+# What are we doing?
+
 ## Deliverables
 ### Literature Review
 * [[Literature Review]]
