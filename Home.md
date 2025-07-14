@@ -11,7 +11,7 @@ Our project is essentially a demonstration of an SQL injection using 3 machines,
 
 * Windows
 * Kali Linux
-* Ubuntu Debian
+* Ubuntu Debian (Dummy Server)
 
 ### Methodology
 * [[Methodology]]
