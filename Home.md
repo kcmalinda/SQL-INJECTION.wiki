@@ -7,6 +7,11 @@ Our capstone project is...
 
 # What are we doing?
 
+Our project is essentially a demonstration of an SQL injection using 3 machines, with three intended objectives for each machine.
+
+### Methodology
+* [[Methodology]]
+
 # What have we done so far?
 
 ## Deliverables
