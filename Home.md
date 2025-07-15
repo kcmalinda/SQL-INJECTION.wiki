@@ -14,9 +14,6 @@ Our project is essentially a demonstration of an SQL injection using 3 machines,
 * Windows (Secondary Attacker)
 * Ubuntu Debian (Dummy Server)
 
-### Methodology
-* [[Methodology]]
-
 # What have we done so far?
 
 ## Deliverables
