@@ -2,12 +2,15 @@
 
 During this week, we have made some plans identifying and installing programs and software for Cycle 1, especially regarding MYSQL logging, MYSQL server, the Kali machine, and the Ubuntu machine. We have also documented some installation instructions for our methodology for these programs, and have made some changes to the github page and the presentation of last year's content just to clarify and clean up any information that was seen as vague or lacking in information regarding the project.
 
+## MYSQL Server
+In order to execute an SQL Injection attack, there needs to be something that is being attacked. This MYSQL server will take up that role in this project. 
+
+###
+
 ## SQL Logging
 As our working database and the victim of the SQL injection, our SQL Server (the Windows machine) will have MYSQL logging **enabled** on the machine. This is necessary for the victim to detect if an attack has happened in the first place. 
 
 ### To enable SQL Logging on a windows machine:
-
-## MYSQL Server
 
 
 ## Kali
