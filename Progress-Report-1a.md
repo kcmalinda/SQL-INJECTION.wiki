@@ -5,6 +5,8 @@ During this week, we have made some plans identifying and installing programs an
 ## SQL Logging
 As our working database and the victim of the SQL injection, our SQL Server (the Windows machine) will have MYSQL logging **enabled** on the machine. This is necessary for the victim to detect if an attack has happened in the first place. 
 
+# To enable SQL Logging on a windows machine:
+
 ## MYSQL Server
 
 
@@ -12,3 +14,4 @@ As our working database and the victim of the SQL injection, our SQL Server (the
 
 
 ## Ubuntu
+
