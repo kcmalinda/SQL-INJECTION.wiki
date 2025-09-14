@@ -22,9 +22,9 @@ https://docs.google.com/document/d/1JzQpwNVhGab6A6fJ3I2tc2tFdbmF_4Xie4ZgM2v35Hc/
 
 
 ## Ubuntu
-This is our web application; in Windows, that was communication (attacker), legitimate traffic. Documentation is still in the works. (Link will be updated here).
+This is our web application; in Windows, that was communication (attacker), legitimate traffic. Documentation is still in the works. (Link to document will be updated here).
 
 ## Windows
 Purpose of this machine: MySQL application logs and Windows event viewer logs (merging the two logs) are two different formats, fusing two different sources. 
-
+(Link to document will be updated here).
 
