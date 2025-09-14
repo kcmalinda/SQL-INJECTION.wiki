@@ -10,7 +10,6 @@ Our capstone project is...
 Our project is essentially a demonstration of an SQL injection using 3 machines, with three intended objectives for each machine.
 
 * Kali Linux (Main Attacker)
-* * 
 * Windows (Secondary Attacker)
 * Ubuntu Debian (Dummy Server)
 
