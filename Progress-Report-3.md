@@ -1,4 +1,4 @@
-This week I will set my Windows box.
+This week, I will set up my Windows box. Due to some errors, we will configure both Windows and Kali this week before our next meeting.
 
 Windows will be where the database is and will hold MYSQL application logs and Windows event viewer logs.
 
