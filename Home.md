@@ -25,10 +25,13 @@ Our project is essentially a demonstration of an SQL injection using 3 machines,
 ### Progress Reports
 
 CCC-411 + CCC-412
-* [[Progress Report-1]]
-* [[Progress Report-1a]]
-* [[Progress Report-2]]
-* [[Progress Report-3]]
-* [[Progress Report-4]]
+
+***
+
+* [[Progress Report-1]] : Kali
+* [[Progress Report-1a]] : Kali
+* [[Progress Report-2]] : Ubuntu
+* [[Progress Report-3]] : Windows
+* [[Progress Report-4]] : Extra configurations/specifications
 
 # What have we learned?
