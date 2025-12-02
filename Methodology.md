@@ -25,7 +25,7 @@ At this moment, I am not sure how I will analyze the data, but if I have two dif
 
 
 
-Extra notes... more to come:
+Extra notes...:
 https://docs.google.com/document/d/19_TZaUCGvNfU6gcqeHbgYarVKbfgXKMbrjN5KdVYnO4/edit?usp=sharing
 
 
