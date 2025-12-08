@@ -1,8 +1,7 @@
-This week, I will set up my Windows box. Due to some errors, we will configure both Windows and Kali this week before our next meeting.
 
-Windows will be where the database is and will hold MYSQL application logs and Windows event viewer logs.
+Windows will be where the database is and will hold MySQL application logs and Windows Event Viewer logs.
 
-Purpose: merging the two logs, fusing two forces
+Purpose: merging the two logs using Wazuh, Wireshark, and PowerShell. 
 
 
 ***
