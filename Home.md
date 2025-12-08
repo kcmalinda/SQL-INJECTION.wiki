@@ -34,6 +34,6 @@ CCC-411 + CCC-412
 * [[Progress Report-3]]: Windows
 * [[Progress Report-4]]: Merging data/analyzing data
 * [[Progress Report 5]]:
-* [[Final project]]
+* [[Final Project](https://docs.google.com/presentation/d/1imFkKnvX5_X9Khvz-VqEYJGpGMVTmcexOEQ8qQvvtyk/edit?slide=id.g3ae5e745682_0_30#slide=id.g3ae5e745682_0_30)]]
 
 # What have we learned?
